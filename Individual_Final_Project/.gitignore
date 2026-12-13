@@ -1,0 +1,6 @@
+core/db_cred.php
+core/payment_cred.php
+core/mail_cred.php
+uploads/applications/*
+!uploads/applications/.htaccess
+!uploads/applications/index.html
